@@ -15,7 +15,7 @@ This application:
 
 > Activate objects and send/receive data by using Blueprint and C++ in network <br>
 > Using widget to send data in network <br>
-> Using parent class to inherit and run network replication events <br>
+> Using parent class to inherit and run network replication events and update replicated variable <br>
 
 
 Using:
